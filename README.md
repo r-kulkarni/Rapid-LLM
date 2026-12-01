@@ -1,5 +1,9 @@
 # RAPID-LLM (course branch)
 
+> **ECE201C Project 3 (block diffusion decoding):** start with
+> [course/BLOCK_DIFFUSION_README.md](course/BLOCK_DIFFUSION_README.md) for the changes, results and
+> reproduction steps. One-shot reproduction: `python course/reproduce.py`.
+
 RAPID-LLM estimates how long a large language model takes to run on given hardware, and how much
 GPU memory it needs. It does not run the model. It turns the model shape (layers, hidden size,
 heads, experts) into matrix multiplications and other operations, prices each one from the GPU's
